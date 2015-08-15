@@ -3,7 +3,7 @@ Welcome to the grblControl wiki!
 **"grblControl" is a GUI application for GRBL-based CNC-machines with G-Code visualizer.**
 
 Supported functions:
-*     Controling GRBL-based cnc-machine via console commands, buttons on form, numpad.
+*     Controlling GRBL-based cnc-machine via console commands, buttons on form, numpad.
 *     Monitoring cnc-machine state.
 *     Loading, editing, saving and sending of G-code files to cnc-machine.
 *     Visualizing G-code files.
