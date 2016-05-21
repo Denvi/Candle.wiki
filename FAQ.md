@@ -6,4 +6,7 @@ You probably did not configure the Homing sequence in your Arduino GRBL paramete
 
 You probably did not configure the probe input in your Arduino GRBL parameter.
 
+**Is it normal that the LED TX and RX Always Flash on the Arduino even if there is no command send and the program is in IDLE State?**
+
+Yes the grblControl always issue a '?' command to inquire about feedback from the Arduino/GRBL in fact it is good news if thoses two LED Flashe
 
