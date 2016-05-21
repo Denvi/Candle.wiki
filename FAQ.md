@@ -1,4 +1,4 @@
-**i got the error "$H < error: Setting disabled" when i press the Home Button why?**
+**i got the error "$H < error: Setting disabled" when I press the Home Button why?**
 
 You probably did not configure the Homing sequence in your Arduino GRBL parameter.
 
