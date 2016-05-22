@@ -13,6 +13,6 @@ Yes the grblControl always issue a '?' command to inquire about feedback from th
 
 **G-code program visualization doesn't work. How to fix it?**
 
-If in a visualizer window nothing is displayed, even axes: probably your graphics card doesn't support OpenGL 2.0 or you haven't installed the last drivers. Update drivers, try different graphics card or use grblControl v0.5.2.
+If in a visualizer window nothing is displayed, even axes and text: probably your graphics card doesn't support OpenGL 2.0 or you haven't installed the last drivers. Update drivers, try different graphics card or use grblControl v0.5.2.
 
 Only G-code program not visualized: most likely your G-code program doesn't have any command which sets "Z" coordinate. Add "G90G0Z0" command to the program start.
