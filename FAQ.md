@@ -5,7 +5,7 @@ Take a look at the GRBL site [Homing Cycle](https://github.com/grbl/grbl/wiki/Co
 
 **I got the error "G38.2Z-1F10 < error: Alarm lock" when i click on the Probe Button why?**
 
-You probably did not configure the probe input in your Arduino GRBL parameter.
+You probably did not configure the probe input in your Arduino GRBL parameter. See [Probe Config](https://github.com/grbl/grbl/wiki/Configuring-Grbl-v0.9#6----probe-pin-invert-bool) or did not connect a probe to the arduino input Analog IN A5
 
 **Is it normal that the LED TX and RX Always Flash on the Arduino even if there is no command send and the program is in IDLE State?**
 
