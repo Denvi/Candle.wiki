@@ -1,3 +1,9 @@
+WORK COORDINATES:
+
+MACHINE COORDINATES:
+
+STATUS:
+
 **Idle:** When waiting for a gcode command
 
 **Running:** When running a GCode command
