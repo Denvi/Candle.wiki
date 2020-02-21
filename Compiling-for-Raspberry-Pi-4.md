@@ -1,4 +1,4 @@
-This is for the 1.1 Version
+**This is for the 1.1 Version I used the source for 1.1.7**
 
 **Get Qt and libraries needed**
 
