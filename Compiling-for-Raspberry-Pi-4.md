@@ -1,5 +1,8 @@
 **This is for the 1.1 version, I used the source for 1.1.7**
 
+I did this on a Raspberry Pi 4 with 4GB memory and 32GB SD Card YMMV with other Pi variants
+Latest Raspbian Desktop 2/23/2020
+
 **Get Qt and libraries needed**
 
 `sudo apt-get install qtcreator qt5-default libqt5serialport5-dev`
