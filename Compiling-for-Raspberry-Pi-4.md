@@ -19,9 +19,9 @@ In src/widgets/qlwidget.cpp you must append:
 
 **Compile with**
 
-qmake Candle.pro
-make 
+`qmake Candle.pro`
+`make `
 
 **Run with**
 
-./Candle
+`./Candle`
