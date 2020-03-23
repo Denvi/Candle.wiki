@@ -27,7 +27,7 @@ This means expanding Z-probe command with G92Zn where 'n' is thickness of your Z
 G91G21; G38.2Z-30F100; G0Z1; G38.2Z-1F10; G92Z5
 ~~~ 
 
-Now after zeroing Z-axis you may type in command G90 Z0 and tool would move right at the top surface of material.
+Now after zeroing Z-axis you may type in command G90 G0 Z0 and tool would move right at the top surface of material.
 
 <img src="https://github.com/Denvi/grblControl/blob/master/src/images/axis_zero.png" height="20">
 **Zero XY**
