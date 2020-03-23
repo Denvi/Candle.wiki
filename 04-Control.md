@@ -19,7 +19,9 @@ G91G21; G38.2Z-30F100; G0Z1; G38.2Z-1F10
 
 Z-probe should be connected at GRBL control board at pin A5 and GND. For probes that engage contact when tool touches probe make sure to set $6=0.
 
-To set coordinate system for new Z0 using probe you have to set coordinate offset for probe thickness. This means expanding Z-probe command with G92Zn where 'n' is thickness of your Z-probe. For example if your probe is 5 mm thick "Z-probe commands" box should contain:
+When tool touches top of Z-probe and stops, it is not located at zero height. Zero height is at bottom of Z-probe. To set coordinate system for new Z0 you have to set coordinate offset for probe thickness. 
+
+This means expanding Z-probe command with G92Zn where 'n' is thickness of your Z-probe. For example if your probe is 5 mm thick "Z-probe commands" box should contain:
 
 ~~~
 G91G21; G38.2Z-30F100; G0Z1; G38.2Z-1F10; G92Z5
