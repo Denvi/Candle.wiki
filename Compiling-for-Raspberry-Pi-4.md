@@ -25,3 +25,10 @@ In src/widgets/qlwidget.cpp you must append:
 **Run with**
 
 `./Candle`
+
+
+***
+
+Refer to
+[pihnat/rpi-Candle](https://github.com/pihnat/rpi-Candle)
+for more info to run or compile Candle on a Raspberry Pi.
