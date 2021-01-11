@@ -13,7 +13,7 @@ In src/frmmain.h you must append the following line:
 
 `#include <QGLFormat>`
 
-In src/widgets/qlwidget.cpp you must append:
+In src/widgets/glwidget.cpp you must append:
 
 `#define GL_PROGRAM_POINT_SIZE 100`
 
