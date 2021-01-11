@@ -19,7 +19,8 @@ In src/widgets/glwidget.cpp you must append:
 
 **Compile with**
 
-`qmake Candle.pro`
+`qmake candle.pro`
+
 `make `
 
 **Run with**
