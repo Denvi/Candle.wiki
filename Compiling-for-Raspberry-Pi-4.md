@@ -1,8 +1,10 @@
 **This is for the 1.1 version, I used the source for 1.1.7**
-Updated 1/1/2021 to include 64-bit and fix some typos
+
+Updated 1/10/2021
 
 I did this on a Raspberry Pi 4 with 4GB memory and 32GB SD Card YMMV with other Pi variants
 Latest Raspbian Desktop 2/23/2020
+
 Tried with 64-bit Raspbian Beta 8/20/2020 (with latest updates)
 
 **Get Qt and libraries needed**
