@@ -1,3 +1,0 @@
-GRBL Control 0.8 programım doğru çalışmaktayken ne olduysa artık Visualizer çalışmıyor. Candle yükledim, onda da Jog komutları aktif değil, çalışmıyor. Lütfen acil bir yardım. Teşekkür ederim.. (Not: eski bilgisayarımda yüklü olan aynı GRBL programıyla CNC cihazım normal ve kusursuz çalışmaktadır. Yani CNC kartımda bir sorun olmadığı anlaşılıyor. GRBL yi defalarca silip yeniden yükledim, fayda etmedi, netice hep aynı.)
-![grblpenceresi](https://github.com/user-attachments/assets/533c69b3-1432-4b71-9f22-71a061e2f2f7)
-![grbljogkomutsorunu](https://github.com/user-attachments/assets/dd1c0392-39a4-4d5f-ad21-8111a631ed9a)
