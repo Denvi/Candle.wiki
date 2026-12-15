@@ -32,7 +32,7 @@ Read-only / UI tools (always available):
 | `file_load` | `path` | Load a G-code file into the editor and visualizer |
 | `ui_tree` | `root`, `filter`, `maxNodes` | Widget tree of all windows: objectName, class, text, rect, visibility |
 | `ui_click` | `objectName` or `text` | Click a widget; `text` targets a button in an open dialog |
-| `ui_set` | `objectName`, `value` | Set editors/checkboxes/combos/sliders |
+| `ui_set` | `objectName`, `value` | Set editors (including multi-line `QPlainTextEdit`/`QTextEdit`), checkboxes, combos, sliders |
 | `action_list` / `action_trigger` | `objectName` | Enumerate and trigger menu/toolbar actions |
 | `message_box` | `accept`, `button` | Inspect (`no args`) or dismiss blocking message popups (recent builds) |
 | `screenshot` | `widget`, `savePath` | PNG of a widget or the whole main window (visualizer included); returned as image content and saved to a file |
