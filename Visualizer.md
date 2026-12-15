@@ -1,6 +1,6 @@
 The Visualizer renders the loaded G-code program as a 3D projection and overlays live controller information while a program runs.
 
-![Visualizer](images/visualizer.png)
+![Visualizer](https://raw.githubusercontent.com/wiki/Denvi/Candle/images/visualizer.png)
 
 ## Toolpath legend
 

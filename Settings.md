@@ -1,6 +1,6 @@
 Settings live in the dialog opened by **Service ▸ Settings**. The left column lists setting groups; the bottom bar has *Set to defaults*, *OK*, and *Cancel*.
 
-![Settings dialog](images/settings.png)
+![Settings dialog](https://raw.githubusercontent.com/wiki/Denvi/Candle/images/settings.png)
 
 ## Connection
 

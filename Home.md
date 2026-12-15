@@ -1,6 +1,6 @@
 **Candle** is a free, open-source GUI application for controlling CNC machines built on the [GRBL](https://github.com/gnea/grbl) firmware, with a built-in G-code visualizer, surface heightmap correction, and scripting. It drives up to 4-axis milling machines and laser engravers from Windows, Linux, and macOS — over a serial port, Telnet (Wi-Fi bridges such as ESP8266), or WebSocket.
 
-![Candle main window](images/main.png)
+![Candle main window](https://raw.githubusercontent.com/wiki/Denvi/Candle/images/main.png)
 
 ## Features
 

@@ -4,7 +4,7 @@ This page walks from a cold machine to the first cut.
 
 Open **Service ▸ Settings ▸ Connection** and choose how the machine talks to the PC:
 
-![Settings window](images/settings.png)
+![Settings window](https://raw.githubusercontent.com/wiki/Denvi/Candle/images/settings.png)
 
 | Type | Use for |
 |------|---------|

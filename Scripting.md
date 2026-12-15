@@ -27,7 +27,7 @@ The first two lines load bindings for Qt globals and widgets. The script asks fo
 
 Press **Start** to run. Press **Debug** to open the debugger — source view, breakpoints, step over/into — like any IDE. Once a script works, move it into a User command or a plugin.
 
-![Script window](images/script.png)
+![Script window](https://raw.githubusercontent.com/wiki/Denvi/Candle/images/script.png)
 
 ## Available objects
 

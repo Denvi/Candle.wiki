@@ -33,7 +33,7 @@ The command table is fully editable — no external editor needed:
 
 Changes can be saved back with **File ▸ Save** (or written to another file with **Save As**).
 
-![Program table](images/program_table.png)
+![Program table](https://raw.githubusercontent.com/wiki/Denvi/Candle/images/program_table.png)
 
 The **Scroll** checkbox keeps the currently transmitted line in view; scrolling the table by hand during a run turns it off automatically.
 
